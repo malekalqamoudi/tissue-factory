@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e9f2ff"/>
+      <stop offset="1" stop-color="#cbe6fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="700" fill="url(#g)"/>
+  <circle cx="1100" cy="180" r="140" fill="#12b3c7" opacity=".22"/>
+  <circle cx="980" cy="340" r="190" fill="#0b6bd6" opacity=".14"/>
+  <rect x="160" y="190" width="520" height="320" rx="28" fill="white" opacity=".82"/>
+  <path d="M270 240c22-18 54-18 76 0 22 18 54 18 76 0 22-18 54-18 76 0" stroke="#0b6bd6" stroke-width="10" fill="none" stroke-linecap="round" opacity=".45"/>
+  <path d="M260 310c18-14 44-14 62 0 18 14 44 14 62 0 18-14 44-14 62 0 18 14 44 14 62 0" stroke="#12b3c7" stroke-width="10" fill="none" stroke-linecap="round" opacity=".45"/>
+  <path d="M270 380c22-18 54-18 76 0 22 18 54 18 76 0 22-18 54-18 76 0" stroke="#0b6bd6" stroke-width="10" fill="none" stroke-linecap="round" opacity=".35"/>
+  <text x="180" y="170" font-family="Arial, sans-serif" font-size="26" fill="#0b2239" font-weight="700">جودة ناعمة • إنتاج سريع • توريد ثابت</text>
+  <text x="180" y="540" font-family="Arial, sans-serif" font-size="14" fill="#5b6b7b">صورة تجريبية (Placeholder) — استبدلها بصورة المصنع لاحقاً</text>
+</svg>

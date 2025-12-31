@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مصنع المنديل | تواصل معنا</title>
+  <meta name="description" content="تواصل وطلب توريد" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="مصنع المنديل">
+        <div class="txt">
+          <b>مصنع المنديل</b>
+          <span>إنتاج • توريد • جودة</span>
+        </div>
+      </a>
+
+      <div class="actions">
+        <button class="btn icon-btn mobile-toggle" data-action="menu" aria-label="القائمة">☰</button>
+        <a class="btn primary" href="contact.html">طلب توريد</a>
+        <button class="btn icon-btn" data-action="theme" aria-label="تغيير الوضع">🌙</button>
+      </div>
+    </nav>
+
+    <div class="nav-links" aria-label="روابط التنقل">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">عن المصنع</a>
+      <a href="products.html">المنتجات</a>
+      <a href="quality.html">الجودة</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+<section class="section">
+  <div class="section-title">
+    <h2>تواصل معنا</h2>
+    <p>عبّي البيانات وإحنا نرجعولك</p>
+  </div>
+
+  <div class="split">
+    <div class="card">
+      <div class="badge">طلب توريد</div>
+      <form class="form" onsubmit="event.preventDefault(); alert('تم إرسال الطلب (نموذج تجريبي). استبدله بنظام إرسال حقيقي لاحقاً.');">
+        <div class="field">
+          <label>الاسم</label>
+          <input type="text" placeholder="مثال: أحمد محمد" required>
+        </div>
+        <div class="field">
+          <label>رقم الهاتف</label>
+          <input type="tel" placeholder="+218 ..." required>
+        </div>
+        <div class="field">
+          <label>نوع الطلب</label>
+          <select required>
+            <option value="" selected disabled>اختر…</option>
+            <option>توريد جملة</option>
+            <option>طلب للشركات/الفنادق</option>
+            <option>تغليف باسم العلامة</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>الرسالة</label>
+          <textarea placeholder="اكتب الكمية والمنتج والمنطقة…" required></textarea>
+        </div>
+        <button class="btn primary" type="submit">إرسال</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <div class="badge">بيانات التواصل</div>
+      <h3>خليها بياناتك الحقيقية</h3>
+      <p>📍 العنوان: (ضع عنوان المصنع)</p>
+      <p>☎️ الهاتف: (ضع رقم التواصل)</p>
+      <p>✉️ البريد: (ضع بريدك)</p>
+      <p>🕘 ساعات العمل: (مثال: السبت–الخميس 9:00–17:00)</p>
+
+      <div style="height:12px"></div>
+      <div class="card" style="background:color-mix(in srgb, var(--card) 86%, transparent)">
+        <b>ملاحظة</b>
+        <p class="small" style="margin:6px 0 0">
+          هذا نموذج HTML فقط. لو تبي إرسال فعلي للبريد/واتساب أو ربط قاعدة بيانات،
+          نقدر نحوله PHP أو Node.js بسهولة.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <b>مصنع المنديل</b>
+        <p class="small">ننتج مناديل ورقية ومناديل مطابخ ومناديل وجه بجودة عالية، مع خيارات توريد للشركات والمتاجر والفنادق.</p>
+        <p class="small">📍 العنوان: (ضع عنوانك هنا) — ☎️ الهاتف: (ضع رقمك) — ✉️ البريد: (ضع بريدك)</p>
+      </div>
+      <div>
+        <b>روابط سريعة</b>
+        <p class="small">
+          <a href="products.html">المنتجات</a> •
+          <a href="quality.html">الجودة</a> •
+          <a href="contact.html">طلب توريد</a>
+        </p>
+        <p class="small">© 2025 جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,309 @@
+/* ===== Tissue Factory Website - RTL Modern UI ===== */
+:root{
+  --bg:#f7fbff;
+  --card:#ffffff;
+  --text:#0b2239;
+  --muted:#5b6b7b;
+  --line:rgba(11,34,57,.12);
+  --primary:#0b6bd6;
+  --primary2:#12b3c7;
+  --shadow: 0 10px 30px rgba(11,34,57,.10);
+  --radius:18px;
+}
+[data-theme="dark"]{
+  --bg:#071520;
+  --card:#0b1f2d;
+  --text:#e9f2ff;
+  --muted:#a9b8c7;
+  --line:rgba(233,242,255,.14);
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  direction: rtl;
+}
+
+/* Layout */
+.container{
+  width:min(1120px, calc(100% - 32px));
+  margin-inline:auto;
+}
+
+/* Header */
+.site-header{
+  position: sticky;
+  top:0;
+  z-index:100;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: color-mix(in srgb, var(--bg) 70%, transparent);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:12px 0;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+  color:inherit;
+}
+.brand img{height:44px;width:auto}
+.brand .txt{display:flex;flex-direction:column;line-height:1.1}
+.brand .txt b{font-size:14px}
+.brand .txt span{font-size:12px;color:var(--muted)}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.nav-links a{
+  text-decoration:none;
+  color:var(--text);
+  padding:10px 12px;
+  border-radius:12px;
+  border:1px solid transparent;
+  font-weight:600;
+  font-size:14px;
+}
+.nav-links a:hover{
+  border-color: var(--line);
+  background: color-mix(in srgb, var(--card) 75%, transparent);
+}
+
+.actions{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.btn{
+  border:1px solid var(--line);
+  background: var(--card);
+  color:var(--text);
+  padding:10px 12px;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:700;
+  font-size:13px;
+  box-shadow:none;
+}
+.btn:hover{box-shadow: var(--shadow)}
+.btn.primary{
+  background: linear-gradient(135deg, var(--primary), var(--primary2));
+  border-color: transparent;
+  color:#fff;
+}
+.icon-btn{
+  width:42px;height:42px;
+  display:grid;place-items:center;
+  border-radius:12px;
+}
+
+/* Mobile nav */
+.mobile-toggle{display:none}
+@media (max-width: 920px){
+  .nav{align-items:flex-start}
+  .mobile-toggle{display:inline-grid}
+  .nav-links{display:none; width:100%; padding-bottom:10px}
+  .nav-links.open{display:flex}
+}
+
+/* Hero */
+.hero{
+  padding:28px 0 14px;
+}
+.hero-card{
+  display:grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap:22px;
+  background: var(--card);
+  border:1px solid var(--line);
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+  overflow:hidden;
+}
+.hero-content{
+  padding:26px;
+}
+.kicker{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 12px;
+  border-radius:999px;
+  border:1px solid var(--line);
+  background: color-mix(in srgb, var(--card) 86%, transparent);
+  font-weight:700;
+  color: var(--muted);
+  font-size:12px;
+}
+h1{
+  margin:14px 0 10px;
+  font-size: clamp(22px, 3.4vw, 36px);
+  letter-spacing:.2px;
+}
+.lead{
+  margin:0 0 16px;
+  color: var(--muted);
+  font-size:15px;
+  line-height:1.8;
+}
+.hero-cta{display:flex; gap:10px; flex-wrap:wrap}
+.hero-media{
+  background: linear-gradient(120deg, color-mix(in srgb, var(--primary) 14%, var(--bg)), color-mix(in srgb, var(--primary2) 12%, var(--bg)));
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:18px;
+}
+.hero-media img{
+  width:100%;
+  max-width:520px;
+  height:auto;
+  border-radius:22px;
+  border:1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  background: var(--bg);
+}
+@media (max-width: 920px){
+  .hero-card{grid-template-columns:1fr}
+}
+
+/* Sections */
+.section{
+  padding: 18px 0 28px;
+}
+.section-title{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:12px;
+  margin: 6px 0 12px;
+}
+.section-title h2{
+  margin:0;
+  font-size:20px;
+}
+.section-title p{
+  margin:0;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.grid{
+  display:grid;
+  gap:14px;
+}
+.grid.cols-3{grid-template-columns: repeat(3, 1fr)}
+.grid.cols-2{grid-template-columns: repeat(2, 1fr)}
+@media (max-width: 920px){
+  .grid.cols-3{grid-template-columns:1fr}
+  .grid.cols-2{grid-template-columns:1fr}
+}
+
+.card{
+  background: var(--card);
+  border:1px solid var(--line);
+  border-radius: var(--radius);
+  padding:16px;
+  box-shadow: none;
+}
+.card:hover{box-shadow: var(--shadow)}
+.card h3{margin:0 0 8px; font-size:16px}
+.card p{margin:0; color:var(--muted); line-height:1.75; font-size:14px}
+.badge{
+  display:inline-flex;
+  padding:6px 10px;
+  border-radius:999px;
+  border:1px solid var(--line);
+  color:var(--muted);
+  font-size:12px;
+  font-weight:800;
+  margin-bottom:10px;
+}
+.split{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:14px;
+}
+@media (max-width: 920px){.split{grid-template-columns:1fr}}
+.list{
+  margin:0;
+  padding:0 18px 0 0;
+  color:var(--muted);
+  line-height:1.9;
+}
+.list li{margin:6px 0}
+
+/* Product cards */
+.product{
+  display:flex;
+  gap:14px;
+  align-items:center;
+}
+.product img{
+  width:96px;
+  height:72px;
+  border-radius:14px;
+  border:1px solid var(--line);
+  background: var(--bg);
+  object-fit:cover;
+}
+.product .meta{flex:1}
+.price{
+  font-weight:900;
+  font-size:13px;
+  color: var(--text);
+}
+
+/* Forms */
+.form{
+  display:grid;
+  gap:10px;
+}
+.field{
+  display:grid;
+  gap:6px;
+}
+label{font-weight:800; font-size:13px}
+input, textarea, select{
+  width:100%;
+  padding:12px 12px;
+  border-radius:14px;
+  border:1px solid var(--line);
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  color:var(--text);
+  outline:none;
+}
+textarea{min-height:120px; resize:vertical}
+input:focus, textarea:focus, select:focus{
+  border-color: color-mix(in srgb, var(--primary) 55%, var(--line));
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--primary) 18%, transparent);
+}
+
+/* Footer */
+.footer{
+  border-top:1px solid var(--line);
+  padding:18px 0 30px;
+  color:var(--muted);
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap:14px;
+}
+@media (max-width: 920px){.footer-grid{grid-template-columns:1fr}}
+.small{font-size:12px; line-height:1.8}
+.footer a{color:inherit}
